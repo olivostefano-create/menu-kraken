@@ -1,0 +1,181 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.3">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="it"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;Kraken - Taberna Marinera&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>:root { --blue: #003366; --gold: #c5a059; --bg: #fdfaf5; --text: #2c3e50; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>body { font-family: 'Helvetica Neue', Arial, sans-serif; margin: 0; background: var(--bg); color: var(--text); line-height: 1.6; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.header { background: var(--blue); color: white; padding: 30px 10px; text-align: center; border-bottom: 5px solid var(--gold); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.logo-text { font-size: 2.5em; font-weight: bold; letter-spacing: 3px; margin: 0; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.sub-logo { font-size: 0.9em; letter-spacing: 5px; opacity: 0.8; text-transform: uppercase; }</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Selezione Lingua */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>#landing { padding: 20px; text-align: center; display: block; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.lang-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; max-width: 400px; margin: 20px auto; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.lang-btn { padding: 15px; border: 2px solid var(--blue); border-radius: 12px; background: white; cursor: pointer; font-size: 1.1em; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 10px; transition: 0.3s; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.lang-btn:hover { background: #eef2f7; transform: translateY(-2px); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Menu */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>#menu-container { display: none; padding: 20px; max-width: 650px; margin: auto; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.nav-tools { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; position: sticky; top: 0; background: var(--bg); padding: 10px 0; z-index: 100; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.back-link { color: var(--blue); text-decoration: none; font-weight: bold; cursor: pointer; border: 1px solid var(--blue); padding: 5px 10px; border-radius: 5px; }</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.cat-header { background: var(--blue); color: white; padding: 12px 15px; border-radius: 5px; margin-top: 35px; text-transform: uppercase; font-size: 1.1em; letter-spacing: 1px; border-left: 8px solid var(--gold); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.menu-item { display: flex; justify-content: space-between; align-items: baseline; margin: 15px 0; border-bottom: 1px solid #ddd; padding-bottom: 8px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.item-info { flex: 1; padding-right: 15px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.item-name { font-weight: bold; display: block; font-size: 1.05em; color: #000; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.item-desc { font-size: 0.85em; color: #555; font-style: italic; display: block; margin-top: 2px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.price { font-weight: bold; color: var(--blue); white-space: nowrap; font-size: 1.05em; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.history-section { background: #fff; border: 1px solid var(--gold); padding: 25px; border-radius: 10px; margin-top: 50px; font-size: 0.95em; line-height: 1.5; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.history-title { color: var(--blue); font-weight: bold; margin-bottom: 12px; display: block; font-size: 1.2em; text-align: center; border-bottom: 1px solid var(--gold); padding-bottom: 10px; }</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>footer { text-align: center; padding: 40px 20px; font-size: 0.8em; opacity: 0.6; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div id="landing"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="header"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="logo-text"&gt;KRAKEN&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="sub-logo"&gt;Taberna Marinera&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2 style="margin-top:40px;"&gt;Scegli la Lingua / Select Language&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="lang-grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button class="lang-btn" onclick="openMenu('it')"&gt;&lt;span&gt;🇮🇹&lt;/span&gt; Italiano&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button class="lang-btn" onclick="openMenu('es')"&gt;&lt;span&gt;🇪🇸&lt;/span&gt; Español&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button class="lang-btn" onclick="openMenu('en')"&gt;&lt;span&gt;🇬🇧&lt;/span&gt; English&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button class="lang-btn" onclick="openMenu('de')"&gt;&lt;span&gt;🇩🇪&lt;/span&gt; Deutsch&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button class="lang-btn" onclick="openMenu('fr')"&gt;&lt;span&gt;🇫🇷&lt;/span&gt; Français&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button class="lang-btn" onclick="openMenu('ru')"&gt;&lt;span&gt;🇷🇺&lt;/span&gt; Русский&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div id="menu-container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="nav-tools"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="back-link" onclick="goBack()"&gt;← Indietro&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;strong id="lang-label" style="color: var(--gold);"&gt;KRAKEN MENU&lt;/strong&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="menu-content"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="history-content" class="history-section"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;footer&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>KRAKEN TABERNA MARINERA&lt;br&gt;Calle del Castillo, Santa Cruz de Tenerife&lt;br&gt;2026</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/footer&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1">const data = {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>it: {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>cats: { c1: "Antipasti e Bruschette", c2: "Primi Piatti", c3: "Pesci e Molluschi", c4: "Le Pizze", c5: "Dessert", c6: "Caffetteria" },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>historyTitle: "25 Luglio 1797: La notte del rispetto",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>historyText: "Nelle acque di Santa Cruz de Tenerife, l'ammiraglio Nelson tentò di conquistare l'isola ma perse il braccio destro colpito dal cannone 'El Tigre'. Il generale Gutiérrez concesse una resa onorevole e, in un gesto di rara cavalleria, Nelson inviò birra inglese ricevendo in cambio il miglior vino delle Canarie.",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>items: [</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{cat: "c1", n: "Salpicon", p: "8,00€"}, {cat: "c1", n: "Crocchette di Baccalà", p: "1,00€"}, {cat: "c1", n: "Pimientos del Padrón", p: "4,00€ / 6,00€"}, {cat: "c1", n: "Papas Arrugadas", p: "6,00€"},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{cat: "c1", n: "Bruschetta Gamberi e Guacamole", p: "7,00€"}, {cat: "c2", n: "Pasta alla Kraken", p: "15,00€"}, {cat: "c2", n: "Risotto Crema di Scampi", p: "16,00€"},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{cat: "c3", n: "Polpo alla Piastra", p: "9,50€ / 17,50€"}, {cat: "c3", n: "Zamburiñas (unità)", p: "2,70€"}, {cat: "c3", n: "Pesce Fresco", p: "S.M."},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{cat: "c4", n: "Margherita", d: "Pomodoro, fior di latte, basilico", p: "7,00€"}, {cat: "c4", n: "Mortazza", d: "Fior di latte, mortadella, pistacchio, burrata", p: "13,50€"}, {cat: "c4", n: "Panozzo n.1", d: "Salsiccia e friarielli", p: "13,50€"},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{cat: "c5", n: "Tiramisù", p: "5,00€"}, {cat: "c6", n: "Barraquito", p: "3,50€"}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>]</p>
+<p class="p1"><span class="Apple-converted-space">    </span>},</p>
+<p class="p1"><span class="Apple-converted-space">    </span>es: {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>cats: { c1: "Entrantes y Bruschettas", c2: "Nuestros Primeros Platos", c3: "Pescados y Mariscos", c4: "Pizzas", c5: "Postres", c6: "Cafetería" },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>historyTitle: "25 de Julio de 1797: La noche del respeto",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>historyText: "En Tenerife, el almirante Nelson perdió su brazo por el cañón 'El Tigre'. El general Gutiérrez permitió una retirada honrosa; Nelson envió cerveza inglesa y recibió a cambio el mejor vino canario.",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>items: [</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{cat: "c1", n: "Salpicón", p: "8,00€"}, {cat: "c1", n: "Croquetas de Bacalao", p: "1,00€"}, {cat: "c1", n: "Pimientos del Padrón", p: "4,00€ / 6,00€"}, {cat: "c1", n: "Papas Arrugadas", p: "6,00€"},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{cat: "c1", n: "Bruschetta Gambas y Guacamole", p: "7,00€"}, {cat: "c2", n: "Pasta alla Kraken", p: "15,00€"}, {cat: "c2", n: "Risotto Crema de Cigalas", p: "16,00€"},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{cat: "c3", n: "Pulpo a la plancha", p: "9,50€ / 17,50€"}, {cat: "c3", n: "Zamburiñas (unidad)", p: "2,70€"}, {cat: "c3", n: "Pescado Fresco", p: "S.M."},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{cat: "c4", n: "Margherita", d: "Tomate, fior di latte, albahaca", p: "7,00€"}, {cat: "c4", n: "Mortazza", d: "Fior di latte, mortadella, pistacho, burrata", p: "13,50€"},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{cat: "c5", n: "Tiramisú", p: "5,00€"}, {cat: "c6", n: "Barraquito", p: "3,50€"}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>]</p>
+<p class="p1"><span class="Apple-converted-space">    </span>},</p>
+<p class="p1"><span class="Apple-converted-space">    </span>en: {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>cats: { c1: "Appetizers &amp; Bruschettas", c2: "Our Pasta Dishes", c3: "Fish &amp; Seafood", c4: "Pizzas", c5: "Desserts", c6: "Coffee Shop" },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>historyTitle: "July 25, 1797: The Night of Respect",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>historyText: "Admiral Nelson lost his arm to the 'El Tigre' cannon. General Gutiérrez granted an honorable surrender. In chivalry, they exchanged English beer for Canary wine.",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>items: [</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{cat: "c1", n: "Salpicon (Seafood Salad)", p: "8,00€"}, {cat: "c1", n: "Cod Croquettes", p: "1,00€"}, {cat: "c1", n: "Canarian Wrinkled Potatoes", p: "6,00€"},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{cat: "c2", n: "Kraken Pasta", p: "15,00€"}, {cat: "c3", n: "Grilled Octopus", p: "9,50€ / 17,50€"}, {cat: "c3", n: "Zamburiñas (Scallops)", p: "2,70€"},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{cat: "c4", n: "Mortazza", d: "Mozzarella, mortadella, pistachio, burrata", p: "13,50€"}, {cat: "c6", n: "Barraquito (Local Coffee)", p: "3,50€"}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>]</p>
+<p class="p1"><span class="Apple-converted-space">    </span>},</p>
+<p class="p1"><span class="Apple-converted-space">    </span>de: {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>cats: { c1: "Vorspeisen &amp; Bruschetta", c2: "Nudelgerichte", c3: "Fisch &amp; Meeresfrüchte", c4: "Pizzen", c5: "Desserts", c6: "Kaffee" },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>historyTitle: "25. Juli 1797: Die Nacht des Respekts",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>historyText: "Admiral Nelson verlor seinen Arm durch die Kanone 'El Tigre'. General Gutiérrez gewährte eine ehrenvolle Kapitulation. Sie tauschten englisches Bier gegen kanarischen Wein.",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>items: [</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{cat: "c1", n: "Salpicon (Meeresfrüchtesalat)", p: "8,00€"}, {cat: "c1", n: "Papas Arrugadas", p: "6,00€"}, {cat: "c3", n: "Oktopus vom Grill", p: "9,50€ / 17,50€"},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{cat: "c4", n: "Margherita", p: "7,00€"}, {cat: "c6", n: "Barraquito", p: "3,50€"}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>]</p>
+<p class="p1"><span class="Apple-converted-space">    </span>},</p>
+<p class="p1"><span class="Apple-converted-space">    </span>fr: {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>cats: { c1: "Entrées et Bruschettas", c2: "Plats de Pâtes", c3: "Poissons et Crustacés", c4: "Pizzas", c5: "Desserts", c6: "Café" },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>historyTitle: "25 Juillet 1797 : La nuit du respect",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>historyText: "L'amiral Nelson a perdu son bras face au canon 'El Tigre'. Le général Gutiérrez a permis une reddition honorable. Ils ont échangé de la bière anglaise contre du vin des Canaries.",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>items: [</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{cat: "c1", n: "Salpicon", p: "8,00€"}, {cat: "c3", n: "Poulpe à la planche", p: "9,50€ / 17,50€"}, {cat: "c4", n: "Mortazza", p: "13,50€"}, {cat: "c6", n: "Barraquito", p: "3,50€"}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>]</p>
+<p class="p1"><span class="Apple-converted-space">    </span>},</p>
+<p class="p1"><span class="Apple-converted-space">    </span>ru: {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>cats: { c1: "Закуски и Брускетты", c2: "Паста и Ризотто", c3: "Рыба и Морепродукты", c4: "Пицца", c5: "Десерты", c6: "Кофе" },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>historyTitle: "25 июля 1797 г.: Ночь уважения",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>historyText: "Адмирал Нельсон потерял руку в битве. Генерал Гутьеррес предложил почетную сдачу. В знак уважения они обменялись английским пивом и канарским вином.",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>items: [</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{cat: "c1", n: "Сальпикон (Морской салат)", p: "8,00€"}, {cat: "c1", n: "Папас Арругадас", p: "6,00€"}, {cat: "c3", n: "Осьминог на гриле", p: "9,50€ / 17,50€"},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{cat: "c4", n: "Пицца Мортацца", p: "13,50€"}, {cat: "c6", n: "Барракито", p: "3,50€"}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>]</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1">};</p>
+<p class="p2"><br></p>
+<p class="p1">function openMenu(lang) {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById('landing').style.display = 'none';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById('menu-container').style.display = 'block';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const content = document.getElementById('menu-content');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const history = document.getElementById('history-content');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const langData = data[lang];</p>
+<p class="p2"><span class="Apple-converted-space">    </span></p>
+<p class="p1"><span class="Apple-converted-space">    </span>let html = "";</p>
+<p class="p1"><span class="Apple-converted-space">    </span>for (let key in langData.cats) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>html += `&lt;div class="cat-header"&gt;${langData.cats[key]}&lt;/div&gt;`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const items = langData.items.filter(i =&gt; i.cat === key);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>items.forEach(item =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>html += `</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="menu-item"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="item-info"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="item-name"&gt;${item.n}&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>${item.d ? `&lt;span class="item-desc"&gt;${item.d}&lt;/span&gt;` : ''}</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="price"&gt;${item.p}&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>content.innerHTML = html;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>history.innerHTML = `&lt;span class="history-title"&gt;${langData.historyTitle}&lt;/span&gt;${langData.historyText}`;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>window.scrollTo(0,0);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function goBack() {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById('landing').style.display = 'block';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById('menu-container').style.display = 'none';</p>
+<p class="p1">}</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
